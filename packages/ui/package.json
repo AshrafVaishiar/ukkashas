@@ -3,7 +3,11 @@
   "version": "0.0.1",
   "private": true,
   "exports": {
-    "./*": "./src/*.tsx"
+    ".": "./src/index.ts",
+    "./button": "./src/button/index.ts",
+    "./container": "./src/container/index.ts",
+    "./heading": "./src/heading/index.ts",
+    "./section": "./src/section/index.ts"
   },
   "scripts": {
     "lint": "eslint . --max-warnings 0",
@@ -11,15 +15,17 @@
     "check-types": "tsc --noEmit"
   },
   "devDependencies": {
-    "@ukkashas/eslint-config": "workspace:*",
-    "@ukkashas/typescript-config": "workspace:*",
     "@types/node": "^22.15.3",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
+    "@ukkashas/eslint-config": "workspace:*",
+    "@ukkashas/typescript-config": "workspace:*",
     "eslint": "^9.39.1",
     "typescript": "5.9.2"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.544.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   }

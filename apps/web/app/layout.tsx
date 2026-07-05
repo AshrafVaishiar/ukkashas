@@ -1,27 +1,20 @@
 import type { Metadata } from "next";
-import { Inter, Cormorant_Garamond } from "next/font/google";
+import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-body",
-  display: "swap",
-});
-
-const cormorant = Cormorant_Garamond({
+const heading = Cormorant_Garamond({
   subsets: ["latin"],
   variable: "--font-heading",
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
+});
+
+const body = Manrope({
+  subsets: ["latin"],
+  variable: "--font-body",
 });
 
 export const metadata: Metadata = {
-  title: {
-    default: "Ukkasha's",
-    template: "%s | Ukkasha's",
-  },
-  description:
-    "Discover premium fragrances curated for elegance and individuality.",
+  title: "UKKASHA'S | Premium Perfume Boutique",
+  description: "Luxury fragrances curated with elegance and craftsmanship.",
 };
 
 export default function RootLayout({
@@ -31,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${cormorant.variable}`}>
+      <body className={`${heading.variable} ${body.variable}`}>
         {children}
       </body>
     </html>

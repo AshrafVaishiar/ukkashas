@@ -1,33 +1,15 @@
 export const colors = {
-  background: {
-    primary: "#0B0B0B",
-    secondary: "#161616",
-    tertiary: "#1F1F1F",
-  },
+  background: "#050505",
 
-  text: {
-    primary: "#F8F6F2",
-    secondary: "#D8D8D8",
-    muted: "#8B8B8B",
-  },
+  surface: "#101010",
 
-  brand: {
-    gold: "#C8A86B",
-    goldLight: "#E6D2A2",
-  },
+  gold: "#C8A96A",
 
-  border: {
-    default: "#2C2C2C",
-  },
+  goldLight: "#E2C48D",
 
-  surface: {
-    card: "#171717",
-    elevated: "#202020",
-  },
+  text: "#F5F5F5",
 
-  state: {
-    success: "#3CB371",
-    warning: "#F4B400",
-    danger: "#D64545",
-  },
-} as const;
+  textMuted: "#A0A0A0",
+
+  border: "#262626",
+};
